@@ -15,13 +15,12 @@
 
 ### 💼 About Me
 
-- 🎯 **7+ years** building robust, scalable and modern software solutions.
-- 🧠 Currently exploring **Web3** technologies.
-- 🏢 CEO & Founder at [**Corelabs**](https://www.corelabs.cl), a boutique software studio delivering high-impact custom platforms.
-- 🛠 I specialize in **Full-Stack Development**, with a strong focus on **React**, **React Native**, **Node.js**, **Next.js**, **NestJS**, and **Cloud Architecture**.
+- 🎯 **8+ years** building robust, scalable and modern software solutions.
+- 🧠 Building with AI.
+- 🏢 CEO & Founder at [**Corelabs**](https://www.corelabs.cl) and [**Drivix**](https://www.drivix.cl).
+- 🛠 I specialize in **Software Development**, **Architecture** and AI Integration.
 - 💬 Ask me about **React, React Native, NodeJS, Tailwind CSS, or system architecture**.
-- 🌍 Visit my portfolio: [**www.maxyvdev.com**](https://www.maxyvdev.com)
-- 📫 Contact me at **maxyverdugo@gmail.com**
+- 📫 Contact me at **gverdugo@corelabs.cl**
 
 ---
 
