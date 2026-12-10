@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Gustavo Verdugo</h1>
-<h3 align="center">🚀 Senior Software Engineer & CEO at Corelabs | 7+ Years of Experience</h3>
+<h3 align="center">🚀 Senior Software Engineer & CEO at Corelabs</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=gustavoverdugo&label=Profile%20views&color=0e75b6&style=flat" alt="gustavoverdugo" />
